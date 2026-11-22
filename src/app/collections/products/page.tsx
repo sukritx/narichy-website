@@ -57,7 +57,6 @@ export default function AllProductsPage() {
     <>
       <JsonLd data={collectionLd} />
       <ProductCollection
-        eyebrow="Narichy Thailand"
         title="สินค้าทั้งหมด"
         description="สูตรอ่อนโยนและมีประสิทธิภาพสำหรับการดูแลจุดซ่อนเร้น ความสดชื่นในทุกวัน และสุขภาพภายใน เลือกชมสินค้าทั้งหมดจาก Narichy"
         items={allProducts as CollectionProduct[]}

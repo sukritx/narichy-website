@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { footerMenu } from "./data";
+import { footerMenu, INSTAGRAM, LINE_OA, SHOPEE, TIKTOK } from "./data";
 import {
   IconInstagram,
   IconLine,
@@ -42,7 +42,7 @@ export function SiteFooter() {
             </p>
             <div className="boj-socials">
               <a
-                href="https://www.instagram.com/narichy.thailand/"
+                href={INSTAGRAM}
                 target="_blank"
                 rel="noreferrer"
                 aria-label="Instagram"
@@ -50,7 +50,7 @@ export function SiteFooter() {
                 <IconInstagram />
               </a>
               <a
-                href="https://www.tiktok.com/search?q=narichy"
+                href={TIKTOK}
                 target="_blank"
                 rel="noreferrer"
                 aria-label="TikTok"
@@ -58,7 +58,7 @@ export function SiteFooter() {
                 <IconTikTok />
               </a>
               <a
-                href="https://shopee.co.th/narichyshop"
+                href={SHOPEE}
                 target="_blank"
                 rel="noreferrer"
                 aria-label="Shopee"
@@ -66,7 +66,7 @@ export function SiteFooter() {
                 <IconShopee />
               </a>
               <a
-                href="http://line.me/ti/p/~@narichy"
+                href={LINE_OA}
                 target="_blank"
                 rel="noreferrer"
                 aria-label="LINE"

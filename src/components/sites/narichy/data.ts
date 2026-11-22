@@ -1,5 +1,7 @@
 ﻿export const SHOPEE = "https://shopee.co.th/narichyshop";
-export const LINE_OA = "http://line.me/ti/p/~@narichy";
+export const LINE_OA = "https://line.me/ti/p/~@narichy";
+export const INSTAGRAM = "https://www.instagram.com/narichy.thailand/";
+export const TIKTOK = "https://www.tiktok.com/@narichythailand";
 const FINN_SUPPLEMENT = "https://shopee.co.th/narichyshop/29310820621";
 const FINN_SPRAY = "https://shopee.co.th/narichyshop/18082240400";
 const FINN_SERUM = "https://shopee.co.th/narichyshop/53205125514";

@@ -34,9 +34,9 @@ export const siteConfig = {
   ],
   social: {
     instagram: "https://www.instagram.com/narichy.thailand/",
-    tiktok: "https://www.tiktok.com/search?q=narichy",
+    tiktok: "https://www.tiktok.com/@narichythailand",
     shopee: "https://shopee.co.th/narichyshop",
-    line: "http://line.me/ti/p/~@narichy",
+    line: "https://line.me/ti/p/~@narichy",
   },
   founder: "Ning Thannaree Thipthanamonsiri",
   address: {

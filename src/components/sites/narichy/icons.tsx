@@ -248,3 +248,14 @@ export function IconVolumeOn({ className }: IconProps) {
     </svg>
   );
 }
+
+export function IconChat({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} aria-hidden="true" {...base}>
+      <path d="M21 11.6a8.4 8.4 0 0 1-9 8.4 9.2 9.2 0 0 1-3.2-.7L4 21l1.3-4.2A8.4 8.4 0 0 1 12.6 3a8.4 8.4 0 0 1 8.4 8.6Z" />
+      <circle cx="8.6" cy="11.7" r="0.9" fill="currentColor" stroke="none" />
+      <circle cx="12.6" cy="11.7" r="0.9" fill="currentColor" stroke="none" />
+      <circle cx="16.6" cy="11.7" r="0.9" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}

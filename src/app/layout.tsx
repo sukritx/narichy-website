@@ -5,6 +5,7 @@ import { AnnouncementBar } from "@/components/sites/narichy/AnnouncementBar";
 import { JsonLd } from "@/components/sites/narichy/JsonLd";
 import { SiteFooter } from "@/components/sites/narichy/SiteFooter";
 import { SiteHeader } from "@/components/sites/narichy/SiteHeader";
+import { SocialWidget } from "@/components/sites/narichy/SocialWidget";
 import { StoreProvider } from "@/components/sites/narichy/store";
 import { siteConfig, siteUrl } from "@/lib/site";
 
@@ -75,7 +76,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#e50914",
+  themeColor: "#5a0201",
   colorScheme: "light",
 };
 
@@ -132,6 +133,7 @@ export default function RootLayout({
           <SiteHeader />
           {children}
           <SiteFooter />
+          <SocialWidget />
         </StoreProvider>
       </body>
     </html>

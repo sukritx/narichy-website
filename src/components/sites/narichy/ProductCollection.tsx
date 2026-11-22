@@ -26,7 +26,7 @@ export type CollectionProduct = {
 type SortOption = "featured" | "price-asc" | "price-desc" | "az";
 
 type ProductCollectionProps = {
-  eyebrow: string;
+  eyebrow?: string;
   title: string;
   description: string;
   items: CollectionProduct[];
@@ -70,7 +70,7 @@ export function ProductCollection({
   return (
     <main className="boj-shop">
       <header className="boj-shop-head">
-        <p className="boj-shop-eyebrow">{eyebrow}</p>
+        {eyebrow ? <p className="boj-shop-eyebrow">{eyebrow}</p> : null}
         <h1 className="boj-shop-title">{title}</h1>
         <p className="boj-shop-intro">{description}</p>
       </header>
