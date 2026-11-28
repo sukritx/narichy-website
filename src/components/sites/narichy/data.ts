@@ -161,6 +161,10 @@ export const productDetails: ProductDetail[] = [
         src: "/images/products/narichy-supplement/IMG_3141.JPG",
         alt: "ภาพรายละเอียดการฟื้นฟูสภาพภายในด้วย Narichy Finn",
       },
+      {
+        src: "/images/products/narichy-supplement/IMG_3140.JPG",
+        alt: "ใบรับจดแจ้ง Narichy Finn จากสำนักงานคณะกรรมการอาหารและยา (อย.) เลขที่ 70-1-18565-5-0390",
+      },
     ],
     variants: [
       {
@@ -215,22 +219,22 @@ export const productDetails: ProductDetail[] = [
       "อาหารเสริมไม่สามารถทดแทนการรับประทานอาหารที่หลากหลายและสมดุลได้ ผลลัพธ์อาจแตกต่างกันในแต่ละบุคคล",
   },
   {
-    slug: "finn-spray",
-    title: "Finn Spray",
-    thaiTitle: "สเปรย์ฟิน",
+    slug: "finn-spray-vanilla",
+    title: "Finn Spray Vanilla Caramel",
+    thaiTitle: "สเปรย์ฟิน วานิลลาคาราเมล",
     vendor: "Narichy",
     category: "ความสดชื่นทุกวัน",
-    cutline: "สเปรย์น้องสาวสูตรอ่อนโยน",
-    tagline: "ความสดชื่นพกพา พร้อมกลิ่นหอมละมุน",
+    cutline: "สเปรย์น้องสาวสูตรอ่อนโยน กลิ่นวานิลลาคาราเมล",
+    tagline: "ความสดชื่นพกพา พร้อมกลิ่นหอมวานิลลาคาราเมล",
     description:
-      "สเปรย์ดูแลจุดซ่อนเร้นสูตรอาหารเกรด ในกลิ่นวานิลลาคาราเมลและสตรอว์เบอร์รี ฉีด 1–2 ครั้งช่วยลดกลิ่นอับและให้กลิ่นหอมอ่อนโยน",
+      "สเปรย์ดูแลจุดซ่อนเร้นสูตรอาหารเกรด ในกลิ่นวานิลลาคาราเมลหอมนุ่ม ฉีด 1–2 ครั้งช่วยลดกลิ่นอับและให้กลิ่นหอมอ่อนโยน",
     story: [
-      "Finn Spray คือผลิตภัณฑ์แรกที่ทำให้หลายคนรู้จัก Narichy ละอองสเปรย์ละเอียดทำจากส่วนผสมเกรดอาหาร มีสองกลิ่นให้เลือกคือ วานิลลาคาราเมลหอมนุ่ม และสตรอว์เบอร์รีหอมสดชื่น",
+      "Finn Spray Vanilla Caramel คือกลิ่นคลาสสิกที่ทำให้หลายคนรู้จัก Narichy ละอองสเปรย์ละเอียดทำจากส่วนผสมเกรดอาหาร ให้กลิ่นวานิลลาคาราเมลหอมนุ่มละมุน",
       "สูตรไม่มีแอลกอฮอล์ อ่อนโยนพอสำหรับใช้ทุกวัน ใช้ใต้เสื้อผ้าได้ง่าย และพกพาใส่กระเป๋าได้สะดวก",
     ],
     rating: "4.9",
-    reviews: "854 รีวิว",
-    reviewCount: 854,
+    reviews: "427 รีวิว",
+    reviewCount: 427,
     price: 199,
     compareAt: 250,
     image: "/images/products/finn-spray-vanilla/vanilla-bottle.jpg",
@@ -244,14 +248,6 @@ export const productDetails: ProductDetail[] = [
         alt: "Finn Spray Vanilla Caramel carton and bottle",
       },
       {
-        src: "/images/products/finn-spray-strawberry/strawberry-box.jpg",
-        alt: "Finn Spray Strawberry carton and bottle",
-      },
-      {
-        src: "/images/products/finn-spray-both/finn-spray-lifestyle.jpg",
-        alt: "Finn Spray bottles styled in a bathroom basket",
-      },
-      {
         src: "/images/products/finn-spray-vanilla/IMG_3032.JPG",
         alt: "ภาพรายละเอียด Finn Spray กลิ่นวานิลลาคาราเมล 1",
       },
@@ -260,60 +256,31 @@ export const productDetails: ProductDetail[] = [
         alt: "ภาพรายละเอียด Finn Spray กลิ่นวานิลลาคาราเมล 2",
       },
       {
-        src: "/images/products/finn-spray-both/finn-spray-lifestyle-2.jpg",
-        alt: "ภาพไลฟ์สไตล์ Finn Spray ทั้งสองกลิ่น",
-      },
-      {
-        src: "/images/products/finn-spray-strawberry/IMG_3020.JPG",
-        alt: "ภาพรายละเอียด Finn Spray กลิ่นสตรอว์เบอร์รี 1",
-      },
-      {
-        src: "/images/products/finn-spray-strawberry/IMG_3021.JPG",
-        alt: "ภาพรายละเอียด Finn Spray กลิ่นสตรอว์เบอร์รี 2",
-      },
-      {
-        src: "/images/products/finn-spray-both/IMG_3015.JPG",
-        alt: "ภาพรายละเอียด Finn Spray ทั้งสองกลิ่น",
+        src: "/images/products/finn-spray-vanilla/IMG_3063.JPG",
+        alt: "ใบรับจดแจ้ง Finn Spray Vanilla Caramel จากสำนักงานคณะกรรมการอาหารและยา (อย.) เลขที่ 11-1-6700009136",
       },
     ],
     variants: [
       {
-        id: "vanilla",
-        label: "วานิลลาคาราเมล",
+        id: "10ml",
+        label: "10 มล.",
         price: 199,
         compareAt: 250,
-        image: "/images/products/finn-spray-vanilla/vanilla-bottle.jpg",
-        note: "10 มล.",
-      },
-      {
-        id: "strawberry",
-        label: "สตรอว์เบอร์รี",
-        price: 199,
-        compareAt: 250,
-        image: "/images/products/finn-spray-strawberry/strawberry-box.jpg",
-        note: "10 มล.",
-      },
-      {
-        id: "duo",
-        label: "เซ็ตคู่",
-        price: 390,
-        compareAt: 500,
-        image: "/images/products/finn-spray-both/finn-spray-lifestyle.jpg",
-        note: "2 × 10 มล.",
+        note: "กลิ่นวานิลลาคาราเมล",
       },
     ],
     bestSeller: true,
-    badges: ["เกรดอาหาร", "ไม่มีแอลกอฮอล์", "ผ่านการทดสอบจากแพทย์ผิวหนัง", "2 กลิ่น"],
+    badges: ["เกรดอาหาร", "ไม่มีแอลกอฮอล์", "ผ่านการทดสอบจากแพทย์ผิวหนัง", "กลิ่นวานิลลาคาราเมล"],
     benefits: [
       "ช่วยลดกลิ่นอับในจุดซ่อนเร้น",
       "สูตรเกรดอาหาร อ่อนโยนต่อผิว",
-      "เพิ่มกลิ่นหอมละมุนและความรู้สึกสะอาด",
+      "เพิ่มกลิ่นหอมวานิลลาคาราเมลละมุนและความรู้สึกสะอาด",
       "พกพาง่าย ให้ความสดชื่นได้ตลอดวัน",
     ],
     ingredients: [
       "น้ำบริสุทธิ์",
       "กลีเซอรีนเกรดอาหาร",
-      "กลิ่นวานิลลาคาราเมลหรือสตรอว์เบอร์รี",
+      "กลิ่นวานิลลาคาราเมล",
       "สารสกัดคาโมไมล์",
       "ว่านหางจระเข้",
       "กรดแลกติก",
@@ -324,10 +291,10 @@ export const productDetails: ProductDetail[] = [
       "ใช้ซ้ำได้ตามต้องการระหว่างวัน ใช้ภายนอกเท่านั้น",
     ],
     details: [
-      "สเปรย์ดูแลจุดซ่อนเร้นสูตรไม่มีแอลกอฮอล์",
+      "สเปรย์ดูแลจุดซ่อนเร้นสูตรไม่มีแอลกอฮอล์ กลิ่นวานิลลาคาราเมล",
       "ขนาด 10 มล. พกพาสะดวก",
-      "มี 2 กลิ่น: วานิลลาคาราเมล และสตรอว์เบอร์รี",
       "ผ่านการทดสอบจากแพทย์ผิวหนัง",
+      "ผ่านการจดแจ้งจากสำนักงานคณะกรรมการอาหารและยา (อย.) เลขที่ 11-1-6700009136",
     ],
     size: "10 มล.",
     madeIn: "Thailand",
@@ -335,7 +302,97 @@ export const productDetails: ProductDetail[] = [
     specs: [
       { label: "รูปแบบ", value: "สเปรย์ดูแลจุดซ่อนเร้น" },
       { label: "ปริมาณ", value: "10 มล." },
-      { label: "กลิ่น", value: "วานิลลาคาราเมล / สตรอว์เบอร์รี" },
+      { label: "กลิ่น", value: "วานิลลาคาราเมล" },
+      { label: "ส่วนผสมสำคัญ", value: "กลีเซอรีนเกรดอาหาร" },
+    ],
+    shopee: FINN_SPRAY,
+    line: LINE_OA,
+    promoRibbon: "ขายดี 4 ล้านขวด",
+    sectionTitles: THAI_SECTION_TITLES,
+    disclaimer:
+      "ใช้ภายนอกเท่านั้น หลีกเลี่ยงการสัมผัสบริเวณดวงตาและผิวที่แตกเป็นแผล หากเกิดการระคายเคือง ให้หยุดใช้",
+  },
+  {
+    slug: "finn-spray-strawberry",
+    title: "Finn Spray Strawberry",
+    thaiTitle: "สเปรย์ฟิน สตรอว์เบอร์รี",
+    vendor: "Narichy",
+    category: "ความสดชื่นทุกวัน",
+    cutline: "สเปรย์น้องสาวสูตรอ่อนโยน กลิ่นสตรอว์เบอร์รี",
+    tagline: "ความสดชื่นพกพา พร้อมกลิ่นหอมสตรอว์เบอร์รี",
+    description:
+      "สเปรย์ดูแลจุดซ่อนเร้นสูตรอาหารเกรด ในกลิ่นสตรอว์เบอร์รีหอมสดชื่น ฉีด 1–2 ครั้งช่วยลดกลิ่นอับและให้กลิ่นหอมอ่อนโยน",
+    story: [
+      "Finn Spray Strawberry ให้กลิ่นสตรอว์เบอร์รีหอมสดชื่นจากละอองสเปรย์ละเอียดที่ทำจากส่วนผสมเกรดอาหาร",
+      "สูตรไม่มีแอลกอฮอล์ อ่อนโยนพอสำหรับใช้ทุกวัน ใช้ใต้เสื้อผ้าได้ง่าย และพกพาใส่กระเป๋าได้สะดวก",
+    ],
+    rating: "4.9",
+    reviews: "427 รีวิว",
+    reviewCount: 427,
+    price: 199,
+    compareAt: 250,
+    image: "/images/products/finn-spray-strawberry/strawberry-box.jpg",
+    images: [
+      {
+        src: "/images/products/finn-spray-strawberry/strawberry-box.jpg",
+        alt: "Finn Spray Strawberry carton and bottle",
+      },
+      {
+        src: "/images/products/finn-spray-strawberry/IMG_3020.JPG",
+        alt: "ภาพรายละเอียด Finn Spray กลิ่นสตรอว์เบอร์รี 1",
+      },
+      {
+        src: "/images/products/finn-spray-strawberry/IMG_3021.JPG",
+        alt: "ภาพรายละเอียด Finn Spray กลิ่นสตรอว์เบอร์รี 2",
+      },
+      {
+        src: "/images/products/finn-spray-strawberry/IMG_3024.JPG",
+        alt: "ใบรับจดแจ้ง Finn Spray Strawberry จากสำนักงานคณะกรรมการอาหารและยา (อย.) เลขที่ 11-1-6600022107",
+      },
+    ],
+    variants: [
+      {
+        id: "10ml",
+        label: "10 มล.",
+        price: 199,
+        compareAt: 250,
+        note: "กลิ่นสตรอว์เบอร์รี",
+      },
+    ],
+    bestSeller: true,
+    badges: ["เกรดอาหาร", "ไม่มีแอลกอฮอล์", "ผ่านการทดสอบจากแพทย์ผิวหนัง", "กลิ่นสตรอว์เบอร์รี"],
+    benefits: [
+      "ช่วยลดกลิ่นอับในจุดซ่อนเร้น",
+      "สูตรเกรดอาหาร อ่อนโยนต่อผิว",
+      "เพิ่มกลิ่นหอมสตรอว์เบอร์รีสดชื่นและความรู้สึกสะอาด",
+      "พกพาง่าย ให้ความสดชื่นได้ตลอดวัน",
+    ],
+    ingredients: [
+      "น้ำบริสุทธิ์",
+      "กลีเซอรีนเกรดอาหาร",
+      "กลิ่นสตรอว์เบอร์รี",
+      "สารสกัดคาโมไมล์",
+      "ว่านหางจระเข้",
+      "กรดแลกติก",
+    ],
+    howToUse: [
+      "เขย่าขวดให้เข้ากันก่อนใช้",
+      "หลังอาบน้ำ ฉีด 1–2 ครั้งบริเวณผิวภายนอกที่สะอาดและแห้ง จากระยะประมาณ 15 ซม.",
+      "ใช้ซ้ำได้ตามต้องการระหว่างวัน ใช้ภายนอกเท่านั้น",
+    ],
+    details: [
+      "สเปรย์ดูแลจุดซ่อนเร้นสูตรไม่มีแอลกอฮอล์ กลิ่นสตรอว์เบอร์รี",
+      "ขนาด 10 มล. พกพาสะดวก",
+      "ผ่านการทดสอบจากแพทย์ผิวหนัง",
+      "ผ่านการจดแจ้งจากสำนักงานคณะกรรมการอาหารและยา (อย.) เลขที่ 11-1-6600022107",
+    ],
+    size: "10 มล.",
+    madeIn: "Thailand",
+    spec: "Intimate body mist",
+    specs: [
+      { label: "รูปแบบ", value: "สเปรย์ดูแลจุดซ่อนเร้น" },
+      { label: "ปริมาณ", value: "10 มล." },
+      { label: "กลิ่น", value: "สตรอว์เบอร์รี" },
       { label: "ส่วนผสมสำคัญ", value: "กลีเซอรีนเกรดอาหาร" },
     ],
     shopee: FINN_SPRAY,
@@ -405,6 +462,10 @@ export const productDetails: ProductDetail[] = [
       {
         src: "/images/products/narichy-finn-serum/IMG_3013.JPG",
         alt: "ภาพรายละเอียดคุณภาพ Narichy Finn Serum",
+      },
+      {
+        src: "/images/products/narichy-finn-serum/IMG_3005.JPG",
+        alt: "ใบรับจดแจ้ง Narichy Finn Serum จากสำนักงานคณะกรรมการอาหารและยา (อย.) เลขที่ 14-1-6800034700",
       },
     ],
     variants: [
@@ -633,6 +694,10 @@ export const productDetails: ProductDetail[] = [
         src: "/images/products/Finn Soap/IMG_3120.JPG",
         alt: "ภาพรายละเอียด Finn Soap 6",
       },
+      {
+        src: "/images/products/Finn Soap/IMG_3187.JPG",
+        alt: "ใบรับจดแจ้ง Finn Soap จากสำนักงานคณะกรรมการอาหารและยา (อย.) เลขที่ 70-1-6500028868",
+      },
     ],
     variants: [
       {
@@ -692,150 +757,6 @@ export const productDetails: ProductDetail[] = [
     sectionTitles: THAI_SECTION_TITLES,
     disclaimer:
       "ใช้ภายนอกเท่านั้น และหยุดใช้หากเกิดการระคายเคือง",
-  },
-  {
-    slug: "narichy-toner",
-    title: "Narichy Toner",
-    thaiTitle: "นาริชชี่ โทนเนอร์",
-    vendor: "Narichy",
-    category: "ดูแลผิวกระจ่างใสทุกวัน",
-    cutline: "โทนเนอร์เช็ดทำความสะอาด ผิวกระจ่างใส",
-    tagline: "ผิวเนียนนุ่ม กระจ่างใส ในทุกวัน",
-    description:
-      "โทนเนอร์เช็ดทำความสะอาดสูตรอ่อนโยนสำหรับผิวแพ้ง่าย ช่วยขจัดสิ่งสกปรก คราบไขมัน และขุยแห้ง พร้อมบำรุงผิวให้เนียนนุ่มและดูกระจ่างใสขึ้น",
-    story: [
-      "Narichy Toner คือโทนเนอร์เช็ดทำความสะอาดที่ออกแบบมาเพื่อผิวแพ้ง่ายโดยเฉพาะ ด้วยเนื้อสัมผัสบางเบาและส่วนผสมจากธรรมชาติ ช่วยขจัดสิ่งสกปรก คราบไขมัน และขุยแห้งที่ตกค้างได้อย่างอ่อนโยน",
-      "สูตร 0% แอลกอฮอล์ ปราศจากพาราเบน ผสาน Niacinamide, Alpha Arbutin และ Zinc PCA ที่ช่วยดูแลผิวให้เนียนนุ่ม กระจ่างใส พร้อมปรับสมดุลน้ำและน้ำมันให้ผิวรู้สึกสบายในทุกวัน",
-    ],
-    rating: "5.0",
-    reviews: "สินค้าใหม่",
-    reviewCount: 0,
-    price: 69,
-    image: "/images/products/narichy-toner/IMG_7840.png",
-    images: [
-      {
-        src: "/images/products/narichy-toner/IMG_7840.png",
-        alt: "Narichy Toner ขนาด 30 ml.",
-      },
-      {
-        src: "/images/products/narichy-toner/IMG_3036.JPG",
-        alt: "รายการสารสกัดสำคัญใน Narichy Toner",
-      },
-      {
-        src: "/images/products/narichy-toner/IMG_3045.JPG",
-        alt: "คุณประโยชน์ของ Narichy Toner",
-      },
-      {
-        src: "/images/products/narichy-toner/IMG_3047.JPG",
-        alt: "ตำแหน่งที่แนะนำให้ใช้ Narichy Toner",
-      },
-      {
-        src: "/images/products/narichy-toner/IMG_3037.JPG",
-        alt: "วิธีใช้ Narichy Toner",
-      },
-      {
-        src: "/images/products/narichy-toner/IMG_3038.JPG",
-        alt: "รายละเอียดสารสกัดหลักและสรรพคุณของ Narichy Toner",
-      },
-      {
-        src: "/images/products/narichy-toner/IMG_3042.JPG",
-        alt: "บริเวณรักแร้ หว่างขา เข่า และผิวที่หมองคล้ำ",
-      },
-      {
-        src: "/images/products/narichy-toner/IMG_3043.JPG",
-        alt: "การจดแจ้งเลขที่ 11-1-6600038568",
-      },
-      {
-        src: "/images/products/narichy-toner/IMG_3085.JPG",
-        alt: "เนื้อโทนเนอร์ใสบางเบาในจานแก้ว",
-      },
-      {
-        src: "/images/products/narichy-toner/IMG_3046.JPG",
-        alt: "ภาพรายละเอียด Narichy Toner",
-      },
-    ],
-    variants: [
-      {
-        id: "1",
-        label: "1 หลอด",
-        price: 69,
-        note: "30 มล.",
-      },
-      {
-        id: "2",
-        label: "2 หลอด",
-        price: 138,
-        note: "30 มล. × 2",
-      },
-      {
-        id: "3",
-        label: "3 หลอด",
-        price: 199,
-        note: "ประหยัดกว่า",
-      },
-      {
-        id: "5",
-        label: "5 หลอด",
-        price: 329,
-        note: "คุ้มที่สุด",
-      },
-    ],
-    bestSeller: false,
-    badges: [
-      "ส่วนผสมจากธรรมชาติ",
-      "เหมาะกับผิวแพ้ง่าย",
-      "0% แอลกอฮอล์",
-      "ไม่มีพาราเบน",
-    ],
-    benefits: [
-      "ช่วยขจัดสิ่งสกปรกและขุยแห้งที่ผิว",
-      "เช็ดตรงไหนขาวตรงนั้น",
-      "ขจัดคราบไขมันและสิ่งสกปรก",
-      "รักษาความชุ่มชื้นของผิว",
-      "ปรับสมดุลน้ำและน้ำมันในผิว",
-      "เหมาะกับผิวทุกประเภท รวมถึงผิวแพ้ง่าย",
-    ],
-    ingredients: [
-      "C12-14 Pareth-15 — ช่วยลดการตึงของผิว ปรับสภาพผิวให้เนียนนุ่ม และเก็บความชุ่มชื้นไว้ในผิว",
-      "Glycerin — ปกป้องผิวไม่ให้แห้งตึง เพิ่มความชุ่มชื้นและความสบายให้ผิว",
-      "Zinc PCA — ช่วยจัดคราบสกปรกและความมันส่วนเกิน ลดโอกาสการเกิดสิวอุดตัน",
-      "Niacinamide — ช่วยลดรอยดำและความหมองคล้ำ เผยผิวเนียนกระจ่างใส",
-      "Alpha Arbutin — ยับยั้งการสังเคราะห์เม็ดสีเมลานิน เพิ่มความกระจ่างใสและปรับสีผิวให้สม่ำเสมอ",
-      "Sodium Citrate — ช่วยปรับค่า pH ของผิวให้อยู่ในสมดุล",
-      "Morus Alba (Mulberry) Root Extract — สารต้านอนุมูลอิสระ ช่วยชะลอริ้วรอยและทำให้ผิวดูกระจ่างใส",
-      "Allantoin — ปลอบประโลมผิว ลดอาการระคายเคืองและอาการอักเสบของผิว",
-      "Fragrance — กลิ่นหอมอ่อน ๆ ให้ความรู้สึกสดชื่น ไม่ฉุน",
-      "Aloe Barbadensis Leaf Extract — ให้ความชุ่มชื้น ปลอบประโลมผิว และช่วยให้ผิวเรียบเนียน",
-    ],
-    howToUse: [
-      "เท Narichy Toner ลงบนสำลีให้ชุ่ม",
-      "เช็ดบริเวณที่ต้องการ เช่น ใบหน้า ลำคอ ใต้รักแร้ หว่างขา เข่า ข้อพับ และหลังคอ",
-      "ใช้เป็นประจำเช้า–เย็น หลังอาบน้ำ เพื่อให้ผิวเนียนนุ่มสดชื่น",
-      "แนะนำให้ใช้ผลิตภัณฑ์กันแดดร่วมด้วยเพื่อผลลัพธ์ที่ดีขึ้น",
-      "ใช้ภายนอกเท่านั้น หลีกเลี่ยงการสัมผัสบริเวณดวงตาและผิวที่แตกเป็นแผล",
-    ],
-    details: [
-      "Narichy Toner โทนเนอร์เช็ดทำความสะอาดสูตรอ่อนโยนสำหรับผิวแพ้ง่าย พร้อมส่วนผสมบำรุงผิว 10 ชนิด",
-      "ช่วยขจัดสิ่งสกปรก คราบไขมัน และขุยแห้งที่ผิว พร้อมปรับสมดุลน้ำและน้ำมันให้ผิวเนียนนุ่ม กระจ่างใส",
-      "ใช้เช็ดได้ทั้งใบหน้า ลำคอ รักแร้ หว่างขา เข่า ข้อพับ และหลังคอ",
-      "ปริมาณ 30 มล. · 0% แอลกอฮอล์ · ไม่มีพาราเบน",
-      "ผ่านการจดแจ้งจากสำนักงานคณะกรรมการอาหารและยา (อย.) เลขที่ 11-1-6600038568",
-    ],
-    size: "30 ml.",
-    madeIn: "Thailand",
-    spec: "Cleansing toner",
-    specs: [
-      { label: "รูปแบบ", value: "โทนเนอร์เช็ดทำความสะอาด" },
-      { label: "ปริมาณ", value: "30 มล." },
-      { label: "เหมาะสำหรับ", value: "ผิวแพ้ง่ายและผิวทุกประเภท" },
-      { label: "จุดเด่น", value: "0% แอลกอฮอล์ · ปราศจากพาราเบน" },
-    ],
-    shopee: SHOPEE,
-    line: LINE_OA,
-    promoRibbon: "โปร 3 หลอด 199.-",
-    sectionTitles: THAI_SECTION_TITLES,
-    disclaimer:
-      "ใช้ภายนอกเท่านั้น หลีกเลี่ยงการสัมผัสบริเวณดวงตาและผิวที่แตกเป็นแผล หากเกิดการระคายเคือง ให้หยุดใช้และปรึกษาแพทย์หรือเภสัชกร",
   },
 ];
 
@@ -909,8 +830,8 @@ export type HeroSlide = {
 export const heroSlides: HeroSlide[] = [
   {
     href: "/collections/products",
-    desktop: "/images/hero/hero-slider-2.jpg",
-    mobile: "/images/hero/hero-slider-2.jpg",
+    desktop: "/images/hero/hero-slider-3.JPG",
+    mobile: "/images/hero/hero-slider-3.JPG",
     align: "left",
     imageAlt: "แบนเนอร์ผลิตภัณฑ์จาก Narichy Thailand",
   },
@@ -964,7 +885,7 @@ export const communityPosts = [
   {
     title: "วิธีสร้างกิจวัตรดูแลจุดซ่อนเร้นในทุกวัน",
     image: "/images/best-sellers/bestsellers-finnspray.jpg",
-    href: "/products/finn-spray",
+    href: "/products/finn-spray-vanilla",
   },
   {
     title: "ดูแลจากภายในสู่ภายนอก: สเปรย์ เซรั่ม และเครื่องดื่มคอลลาเจน",
@@ -1032,7 +953,7 @@ const finn = {
     productImage: "/images/products/finn-spray-vanilla/vanilla-bottle.jpg",
     productName: "Finn Spray",
     price: "฿199",
-    href: "/products/finn-spray",
+    href: "/products/finn-spray-vanilla",
   },
   serum: {
     productImage: "/images/products/narichy-finn-serum/serum-box.jpg",
@@ -1063,11 +984,18 @@ export const ugcCards: UgcCard[] = [
 
 export const aboutProducts = [
   {
-    title: "Finn Spray",
-    text: "The hero product that started it all. A gentle intimate spray in Vanilla Caramel and Strawberry that helps eliminate odor and leaves skin feeling fresh and confident all day.",
+    title: "Finn Spray Vanilla Caramel",
+    text: "The hero product that started it all. A gentle intimate spray in a soft vanilla caramel scent that helps eliminate odor and leaves skin feeling fresh and confident all day.",
     price: "THB 199",
-    link: "/products/finn-spray",
+    link: "/products/finn-spray-vanilla",
     image: "/images/products/finn-spray-vanilla/vanilla-bottle.jpg",
+  },
+  {
+    title: "Finn Spray Strawberry",
+    text: "A gentle intimate spray in a fresh strawberry scent that helps eliminate odor and leaves skin feeling fresh and confident all day.",
+    price: "THB 199",
+    link: "/products/finn-spray-strawberry",
+    image: "/images/products/finn-spray-strawberry/strawberry-box.jpg",
   },
   {
     title: "Narichy Finn Serum",

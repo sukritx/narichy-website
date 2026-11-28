@@ -6,6 +6,20 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   compress: true,
   reactStrictMode: true,
+  async redirects() {
+    return [
+      {
+        source: "/products/finn-spray",
+        destination: "/products/finn-spray-vanilla",
+        permanent: true,
+      },
+      {
+        source: "/products/narichy-toner",
+        destination: "/collections/products",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

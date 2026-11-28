@@ -10,7 +10,7 @@ import { siteUrl } from "@/lib/site";
 export const metadata: Metadata = {
   title: "สินค้าทั้งหมด",
   description:
-    "เลือกซื้อผลิตภัณฑ์ดูแลจุดซ่อนเร้นและสุขภาพภายในจาก Narichy Thailand ได้ครบทุกชิ้น — Finn Spray, Finn Serum, เครื่องดื่ม Narichy Finn, Cleansing Mousse Foam, Finn Soap และ Narichy Toner",
+    "เลือกซื้อผลิตภัณฑ์ดูแลจุดซ่อนเร้นและสุขภาพภายในจาก Narichy Thailand ได้ครบทุกชิ้น — Finn Spray Vanilla Caramel, Finn Spray Strawberry, Finn Serum, เครื่องดื่ม Narichy Finn, Cleansing Mousse Foam และ Finn Soap",
   alternates: {
     canonical: "/collections/products",
   },
