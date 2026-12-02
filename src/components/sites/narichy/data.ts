@@ -591,7 +591,7 @@ export const productDetails: ProductDetail[] = [
         note: "pH 4.5 · ไม่มีแอลกอฮอล์",
       },
     ],
-    bestSeller: false,
+    bestSeller: true,
     badges: ["ไม่มีแอลกอฮอล์", "ไม่มีพาราเบน", "pH 4.5 สมดุล", "เหมาะกับผิวแพ้ง่าย"],
     benefits: [
       "ทำความสะอาดจุดซ่อนเร้นอย่างอ่อนโยน",

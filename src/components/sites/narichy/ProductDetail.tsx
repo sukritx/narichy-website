@@ -4,7 +4,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { useStore } from "./store";
 import type { ProductDetail as ProductDetailType } from "./data";
 import {
@@ -27,9 +27,10 @@ const priceFormatter = new Intl.NumberFormat("th-TH", {
 type ProductDetailProps = {
   product: ProductDetailType;
   related: ProductDetailType[];
+  images: { src: string; alt: string }[];
 };
 
-export function ProductDetail({ product, related }: ProductDetailProps) {
+export function ProductDetail({ product, related, images }: ProductDetailProps) {
   const { addToCart } = useStore();
   const [selectedVariantId, setSelectedVariantId] = useState(
     product.variants[0]?.id ?? "",
@@ -37,7 +38,6 @@ export function ProductDetail({ product, related }: ProductDetailProps) {
   const [activeImage, setActiveImage] = useState(0);
   const [quantity, setQuantity] = useState(1);
   const [added, setAdded] = useState(false);
-  const thumbsRef = useRef<HTMLDivElement>(null);
 
   const selectedVariant =
     product.variants.find((variant) => variant.id === selectedVariantId) ??
@@ -51,14 +51,8 @@ export function ProductDetail({ product, related }: ProductDetailProps) {
     shipping: product.sectionTitles?.shipping ?? "การจัดส่งและคืนสินค้า",
   };
 
-  const selectedImage = product.images[activeImage] ?? product.images[0];
-
   const selectVariant = (variantId: string) => {
     setSelectedVariantId(variantId);
-    const variant = product.variants.find((item) => item.id === variantId);
-    if (!variant?.image) return;
-    const index = product.images.findIndex((image) => image.src === variant.image);
-    if (index >= 0) setActiveImage(index);
   };
 
   useEffect(() => {
@@ -67,12 +61,21 @@ export function ProductDetail({ product, related }: ProductDetailProps) {
     return () => window.clearTimeout(timer);
   }, [added]);
 
+  const imageCount = images.length;
+  const activeIndex = imageCount > 0 ? activeImage % imageCount : 0;
+  const activeSlide = images[activeIndex] ?? images[0];
+  const showSlide = (index: number) => {
+    if (imageCount === 0) return;
+    setActiveImage(((index % imageCount) + imageCount) % imageCount);
+  };
+
   useEffect(() => {
-    const container = thumbsRef.current;
-    if (!container) return;
-    const active = container.querySelector<HTMLElement>(".boj-pdp-thumb.is-active");
-    active?.scrollIntoView({ block: "nearest", inline: "nearest", behavior: "smooth" });
-  }, [activeImage]);
+    if (imageCount <= 1) return;
+    const timer = window.setInterval(() => {
+      setActiveImage((index) => (index + 1) % imageCount);
+    }, 4000);
+    return () => window.clearInterval(timer);
+  }, [imageCount]);
 
   const currentPrice = selectedVariant?.price ?? product.price;
   const compareAt = selectedVariant?.compareAt ?? product.compareAt;
@@ -106,41 +109,67 @@ export function ProductDetail({ product, related }: ProductDetailProps) {
 
       <div className="boj-pdp-grid">
         <div className="boj-pdp-gallery">
-          <div className="boj-pdp-thumbs" ref={thumbsRef} aria-label="รูปสินค้า">
-            {product.images.map((image, index) => (
-              <button
-                type="button"
-                key={`${image.src}-${index}`}
-                className={`boj-pdp-thumb${index === activeImage ? " is-active" : ""}`}
-                aria-label={`ดูรูปที่ ${index + 1}: ${image.alt}`}
-                aria-pressed={index === activeImage}
-                onClick={() => setActiveImage(index)}
-              >
-                <img src={image.src} alt="" width={180} height={180} loading="lazy" />
-              </button>
-            ))}
+          <div className="boj-pdp-stage" aria-roledescription="สไลด์โชว์" aria-label="รูปสินค้า">
+            {product.promoRibbon ? (
+              <span className="boj-pdp-ribbon">{product.promoRibbon}</span>
+            ) : null}
+            {product.bestSeller ? (
+              <span className="boj-pdp-flag">ขายดี</span>
+            ) : null}
+
+            {activeSlide ? (
+              <img
+                key={activeSlide.src}
+                className="boj-pdp-slide-img"
+                src={activeSlide.src}
+                alt={activeSlide.alt}
+                width={1200}
+                height={1200}
+                loading="eager"
+              />
+            ) : null}
+
+            {imageCount > 1 ? (
+              <>
+                <button
+                  type="button"
+                  className="boj-pdp-nav prev"
+                  aria-label="รูปก่อนหน้า"
+                  onClick={() => showSlide(activeIndex - 1)}
+                >
+                  <IconChevronRight />
+                </button>
+                <button
+                  type="button"
+                  className="boj-pdp-nav next"
+                  aria-label="รูปถัดไป"
+                  onClick={() => showSlide(activeIndex + 1)}
+                >
+                  <IconChevronRight />
+                </button>
+                <span className="boj-pdp-slide-count" aria-live="polite">
+                  {activeIndex + 1} / {imageCount}
+                </span>
+              </>
+            ) : null}
           </div>
 
-          <div className="boj-pdp-stage">
-            <div className="boj-pdp-main">
-              {product.promoRibbon ? (
-                <span className="boj-pdp-ribbon">{product.promoRibbon}</span>
-              ) : null}
-              {product.bestSeller ? (
-                <span className="boj-pdp-flag">ขายดี</span>
-              ) : null}
-              {selectedImage ? (
-                <img
-                  key={selectedImage.src}
-                  src={selectedImage.src}
-                  alt={selectedImage.alt}
-                  width={1100}
-                  height={1100}
-                  loading="eager"
-                />
-              ) : null}
+          {imageCount > 1 ? (
+            <div className="boj-pdp-thumbs" aria-label="รูปสินค้าทั้งหมด">
+              {images.map((image, index) => (
+                <button
+                  type="button"
+                  key={`${image.src}-${index}`}
+                  className={`boj-pdp-thumb${index === activeIndex ? " is-active" : ""}`}
+                  aria-label={`ดูรูปที่ ${index + 1}: ${image.alt}`}
+                  aria-pressed={index === activeIndex}
+                  onClick={() => showSlide(index)}
+                >
+                  <img src={image.src} alt="" width={180} height={180} loading="lazy" />
+                </button>
+              ))}
             </div>
-          </div>
+          ) : null}
         </div>
 
         <div className="boj-pdp-info">

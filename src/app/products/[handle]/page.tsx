@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { readdirSync } from "node:fs";
+import path from "node:path";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/sites/narichy/JsonLd";
 import { ProductDetail } from "@/components/sites/narichy/ProductDetail";
@@ -7,11 +9,45 @@ import {
   getRelatedProducts,
   productDetails,
 } from "@/components/sites/narichy/data";
+import type { ProductDetail as ProductDetailType } from "@/components/sites/narichy/data";
 import { siteUrl } from "@/lib/site";
 
 type ProductPageProps = {
   params: Promise<{ handle: string }>;
 };
+
+const IMAGE_EXTENSIONS = new Set([".jpg", ".jpeg", ".png", ".webp", ".gif", ".avif"]);
+
+function getProductImages(product: ProductDetailType) {
+  const folder = path.posix.dirname(product.image.replace(/\\/g, "/"));
+  const directory = path.join(process.cwd(), "public", folder.replace(/^\/+/, ""));
+  const altBySrc = new Map(product.images.map((image) => [image.src, image.alt]));
+
+  let files: string[] = [];
+  try {
+    files = readdirSync(directory).filter((file) =>
+      IMAGE_EXTENSIONS.has(path.extname(file).toLowerCase()),
+    );
+  } catch {
+    return product.images;
+  }
+
+  files.sort((a, b) => a.localeCompare(b));
+  const primaryFile = path.basename(product.image);
+  const primaryIndex = files.indexOf(primaryFile);
+  if (primaryIndex > 0) {
+    files.splice(primaryIndex, 1);
+    files.unshift(primaryFile);
+  }
+
+  return files.map((file) => {
+    const src = `${folder}/${file}`;
+    return {
+      src,
+      alt: altBySrc.get(src) ?? `${product.title} — ${path.parse(file).name}`,
+    };
+  });
+}
 
 export function generateStaticParams() {
   return productDetails.map((product) => ({ handle: product.slug }));
@@ -57,6 +93,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
   if (!product) notFound();
 
   const related = getRelatedProducts(handle);
+  const images = getProductImages(product);
   const productLd = {
     "@context": "https://schema.org",
     "@type": "Product",
@@ -64,7 +101,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
     name: product.title,
     alternateName: product.thaiTitle,
     description: product.description,
-    image: product.images.map((image) => `${siteUrl}${image.src}`),
+    image: images.map((image) => `${siteUrl}${encodeURI(image.src)}`),
     sku: `narichy-${product.slug}`,
     category: product.category,
     brand: {
@@ -100,7 +137,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
   return (
     <>
       <JsonLd data={productLd} />
-      <ProductDetail product={product} related={related} />
+      <ProductDetail product={product} related={related} images={images} />
       <JsonLd
         data={{
           "@context": "https://schema.org",
