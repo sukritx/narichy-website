@@ -537,8 +537,8 @@ export const productDetails: ProductDetail[] = [
     rating: "4.8",
     reviews: "320 รีวิว",
     reviewCount: 320,
-    price: 199,
-    compareAt: 260,
+    price: 290,
+    compareAt: 350,
     image: "/images/products/cleansing-mousse-foam/mousse-box.jpg",
     images: [
       {
@@ -580,6 +580,34 @@ export const productDetails: ProductDetail[] = [
       {
         src: "/images/products/cleansing-mousse-foam/IMG_4583.JPG",
         alt: "ภาพรายละเอียด Cleansing Mousse Foam 5",
+      },
+      {
+        src: "/images/products/cleansing-mousse-foam/IMG_3219.JPG",
+        alt: "Narichy Cleansing Mousse Foam carton and pump bottle on a white background",
+      },
+      {
+        src: "/images/products/cleansing-mousse-foam/IMG_4505.JPG",
+        alt: "Cleansing Mousse Foam four-step how to use guide",
+      },
+      {
+        src: "/images/products/cleansing-mousse-foam/IMG_4509.JPG",
+        alt: "Narichy Cleansing Mousse Foam box and bottle product shot",
+      },
+      {
+        src: "/images/products/cleansing-mousse-foam/IMG_4581.JPG",
+        alt: "Cleansing Mousse Foam gentle cleansing with pH 4.5 and 99.9% odor reduction",
+      },
+      {
+        src: "/images/products/cleansing-mousse-foam/IMG_4582.JPG",
+        alt: "Cleansing Mousse Foam gentle on sensitive skin benefits",
+      },
+      {
+        src: "/images/products/cleansing-mousse-foam/IMG_4584.JPG",
+        alt: "Cleansing Mousse Foam soft foam texture and key benefits",
+      },
+      {
+        src: "/images/products/cleansing-mousse-foam/IMG_6985.PNG",
+        alt: "Cleansing Mousse Foam Thai FDA registration details",
       },
     ],
     variants: [
@@ -964,7 +992,7 @@ const finn = {
   mousse: {
     productImage: "/images/products/cleansing-mousse-foam/mousse-box.jpg",
     productName: "Cleansing Mousse Foam",
-    price: "฿199",
+    price: "฿290",
     href: "/products/cleansing-mousse-foam",
   },
 };
@@ -1014,7 +1042,7 @@ export const aboutProducts = [
   {
     title: "Cleansing Mousse Foam",
     text: "A cloud-soft daily cleanser that lifts away discharge, sweat and odour while respecting sensitive skin. Soap-free, SLS-free and pH-balanced.",
-    price: "THB 199",
+    price: "THB 290",
     link: "/products/cleansing-mousse-foam",
     image: "/images/products/cleansing-mousse-foam/mousse-box.jpg",
   },
