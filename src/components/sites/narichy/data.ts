@@ -237,8 +237,12 @@ export const productDetails: ProductDetail[] = [
     reviewCount: 427,
     price: 199,
     compareAt: 250,
-    image: "/images/products/finn-spray-vanilla/vanilla-bottle.jpg",
+    image: "/images/products/finn-spray-vanilla/IMG_3100.JPG",
     images: [
+      {
+        src: "/images/products/finn-spray-vanilla/IMG_3100.JPG",
+        alt: "Finn Spray Vanilla Caramel bottle and carton styled on a wooden tray with caramel treats",
+      },
       {
         src: "/images/products/finn-spray-vanilla/vanilla-bottle.jpg",
         alt: "Finn Spray Vanilla Caramel 10 ml bottle",
@@ -978,7 +982,7 @@ const finn = {
     href: "/products/narichy-finn",
   },
   spray: {
-    productImage: "/images/products/finn-spray-vanilla/vanilla-bottle.jpg",
+    productImage: "/images/products/finn-spray-vanilla/IMG_3100.JPG",
     productName: "Finn Spray",
     price: "฿199",
     href: "/products/finn-spray-vanilla",
@@ -1016,7 +1020,7 @@ export const aboutProducts = [
     text: "The hero product that started it all. A gentle intimate spray in a soft vanilla caramel scent that helps eliminate odor and leaves skin feeling fresh and confident all day.",
     price: "THB 199",
     link: "/products/finn-spray-vanilla",
-    image: "/images/products/finn-spray-vanilla/vanilla-bottle.jpg",
+    image: "/images/products/finn-spray-vanilla/IMG_3100.JPG",
   },
   {
     title: "Finn Spray Strawberry",
