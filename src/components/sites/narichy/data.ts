@@ -237,11 +237,11 @@ export const productDetails: ProductDetail[] = [
     reviewCount: 427,
     price: 199,
     compareAt: 250,
-    image: "/images/products/finn-spray-vanilla/IMG_3100.JPG",
+    image: "/images/products/finn-spray-vanilla/vanilla-cover-image.JPG",
     images: [
       {
-        src: "/images/products/finn-spray-vanilla/IMG_3100.JPG",
-        alt: "Finn Spray Vanilla Caramel bottle and carton styled on a wooden tray with caramel treats",
+        src: "/images/products/finn-spray-vanilla/vanilla-cover-image.JPG",
+        alt: "Finn Spray Vanilla Caramel carton and bottle packshot",
       },
       {
         src: "/images/products/finn-spray-vanilla/vanilla-bottle.jpg",
@@ -425,11 +425,11 @@ export const productDetails: ProductDetail[] = [
     reviewCount: 175,
     price: 490,
     compareAt: 590,
-    image: "/images/products/narichy-finn-serum/serum-box.jpg",
+    image: "/images/products/narichy-finn-serum/serum-cover-image.JPG",
     images: [
       {
-        src: "/images/products/narichy-finn-serum/serum-box.jpg",
-        alt: "Narichy Finn Serum White & Bright carton and tube",
+        src: "/images/products/narichy-finn-serum/serum-cover-image.JPG",
+        alt: "Narichy Finn Serum White & Bright carton and tube packshot",
       },
       {
         src: "/images/products/narichy-finn-serum/serum-tube.jpg",
@@ -684,10 +684,10 @@ export const productDetails: ProductDetail[] = [
     reviewCount: 2256,
     price: 69,
     compareAt: 99,
-    image: "/images/products/Finn Soap/soap-box.jpg",
+    image: "/images/products/Finn Soap/soap-cover-image.png",
     images: [
       {
-        src: "/images/products/Finn Soap/soap-box.jpg",
+        src: "/images/products/Finn Soap/soap-cover-image.png",
         alt: "Finn Soap carton and rose-embossed cleansing bar",
       },
       {
@@ -862,8 +862,8 @@ export type HeroSlide = {
 export const heroSlides: HeroSlide[] = [
   {
     href: "/collections/products",
-    desktop: "/images/hero/hero-slider-3.JPG",
-    mobile: "/images/hero/hero-slider-3.JPG",
+    desktop: "/images/hero/hero-slider-4.jpg",
+    mobile: "/images/hero/hero-slider-4.jpg",
     align: "left",
     imageAlt: "แบนเนอร์ผลิตภัณฑ์จาก Narichy Thailand",
   },
@@ -982,13 +982,13 @@ const finn = {
     href: "/products/narichy-finn",
   },
   spray: {
-    productImage: "/images/products/finn-spray-vanilla/IMG_3100.JPG",
+    productImage: "/images/products/finn-spray-vanilla/vanilla-cover-image.JPG",
     productName: "Finn Spray",
     price: "฿199",
     href: "/products/finn-spray-vanilla",
   },
   serum: {
-    productImage: "/images/products/narichy-finn-serum/serum-box.jpg",
+    productImage: "/images/products/narichy-finn-serum/serum-cover-image.JPG",
     productName: "Narichy Finn Serum",
     price: "฿490",
     href: "/products/finn-serum",
@@ -1020,7 +1020,7 @@ export const aboutProducts = [
     text: "The hero product that started it all. A gentle intimate spray in a soft vanilla caramel scent that helps eliminate odor and leaves skin feeling fresh and confident all day.",
     price: "THB 199",
     link: "/products/finn-spray-vanilla",
-    image: "/images/products/finn-spray-vanilla/IMG_3100.JPG",
+    image: "/images/products/finn-spray-vanilla/vanilla-cover-image.JPG",
   },
   {
     title: "Finn Spray Strawberry",
@@ -1034,7 +1034,7 @@ export const aboutProducts = [
     text: "A gentle brightening serum powered by French Alpha Arbutin. It moisturizes, smooths, and helps even out the look of delicate skin — the viral เซรั่มปิ๊เรืองแสง.",
     price: "THB 490",
     link: "/products/finn-serum",
-    image: "/images/products/narichy-finn-serum/serum-box.jpg",
+    image: "/images/products/narichy-finn-serum/serum-cover-image.JPG",
   },
   {
     title: "Narichy Finn",
@@ -1055,7 +1055,7 @@ export const aboutProducts = [
     text: "A gentle daily intimate bar that helps maintain pH balance and keeps musty odors away, while staying kind to sensitive skin.",
     price: "THB 69",
     link: "/products/finn-soap",
-    image: "/images/products/Finn Soap/soap-box.jpg",
+    image: "/images/products/Finn Soap/soap-cover-image.png",
   },
 ];
 
